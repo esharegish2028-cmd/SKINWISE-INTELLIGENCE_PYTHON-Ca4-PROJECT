@@ -1,0 +1,76 @@
+SKINWISE INTELLIGENCE - TEST LOG
+============================================================
+Test 1 [Normal] Add the five sample products
+  Expected: 5 products, total AED 275.00
+  Actual  : 5 products, total AED 275.00
+  Result  : PASS
+Test 2 [Normal] Budget AED 300
+  Expected: Budget remaining: AED 25.00
+  Actual  : Budget remaining: AED 25.00
+  Result  : PASS
+Test 3 [Boundary] Budget exactly AED 275
+  Expected: Budget fully used
+  Actual  : Budget fully used
+  Result  : PASS
+Test 4 [Boundary] Budget AED 274.99
+  Expected: Over budget by AED 0.01
+  Actual  : Over budget by AED 0.01
+  Result  : PASS
+Test 5 [Boundary] Expiry 2027-02 then 2027-03 (today 2026-12)
+  Expected: Expiring soon, OK
+  Actual  : Expiring soon, OK
+  Result  : PASS
+Test 6 [Invalid] Price "sixty"
+  Expected: Enter a valid price greater than zero. Vault still 5
+  Actual  : Enter a valid price greater than zero. Vault still 5
+  Result  : PASS
+Test 7 [Retry] Same product, price corrected to "60"
+  Expected: Rose Toner added. Vault now 6
+  Actual  : Rose Toner added. Vault now 6
+  Result  : PASS
+Test 8 [Boundary] Price "0" and "-5"
+  Expected: False, False
+  Actual  : False, False
+  Result  : PASS
+Test 9 [Invalid] Expiry "12/2027"
+  Expected: Enter expiry as YYYY-MM, for example 2027-03.
+  Actual  : Enter expiry as YYYY-MM, for example 2027-03.
+  Result  : PASS
+Test 10 [Retry] Expiry corrected to "2027-12"
+  Expected: Night Cream added.
+  Actual  : Night Cream added.
+  Result  : PASS
+Test 11 [Invalid] Blank name; ingredients ' , , '
+  Expected: Enter the product name. | Enter at least one ingredient, separated by commas.
+  Actual  : Enter the product name. | Enter at least one ingredient, separated by commas.
+  Result  : PASS
+Test 12 [Normal] Compare Gentle Cleanser and Niacinamide Serum
+  Expected: Shared ingredients: glycerin, niacinamide
+  Actual  : Shared ingredients: glycerin, niacinamide
+  Result  : PASS
+Test 13 [Normal] Compare Retinol Serum and Glow Peel Pads
+  Expected: True
+  Actual  : True
+  Result  : PASS
+Test 14 [Normal] Build PM and AM routines
+  Expected: PM has no sunscreen: True, AM has no exfoliant: True
+  Actual  : PM has no sunscreen: True, AM has no exfoliant: True
+  Result  : PASS
+Test 15 [Normal] Sample vault insights
+  Expected: Serum (2)
+  Actual  : Serum (2)
+  Result  : PASS
+Test 16 [Normal] Look up "  NIACINAMIDE "
+  Expected: Function: Antioxidant
+  Actual  : Function: Antioxidant
+  Result  : PASS
+Test 17 [File] Save, new vault, load
+  Expected: 5 products, AED 275.00, Sunscreen AM only: ('AM',)
+  Actual  : 5 products, AED 275.00, Sunscreen AM only: ('AM',)
+  Result  : PASS
+Test 18 [Invalid] Load a file that does not exist
+  Expected: No saved vault yet. Starting an empty vault.
+  Actual  : No saved vault yet. Starting an empty vault.
+  Result  : PASS
+============================================================
+18 of 18 tests passed

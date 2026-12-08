@@ -1,0 +1,6 @@
+budget|300.0
+Gentle Cleanser|PureLeaf|Cleanser|45.0|2027-06|glycerin;ceramides;niacinamide
+Niacinamide Serum|PureLeaf|Serum|65.0|2027-03|niacinamide;zinc pca;glycerin
+Hydrating Serum|AquaRoot|Serum|55.0|2027-05|hyaluronic acid;glycerin;panthenol
+Barrier Moisturiser|AquaRoot|Moisturiser|50.0|2027-08|ceramides;glycerin;dimethicone
+Daily Sunscreen|DermaLab|Sunscreen|60.0|2027-01|zinc oxide;glycerin;tocopherol
